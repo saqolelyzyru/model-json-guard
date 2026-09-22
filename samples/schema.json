@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "required": ["id", "type", "created_at"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "minLength": 3},
+    "type": {"type": "string", "enum": ["payment.captured", "payment.failed", "invoice.paid"]},
+    "created_at": {"type": "string", "format": "date-time"},
+    "amount": {"type": "number", "minimum": 0, "maximum": 100000},
+    "tags": {"type": "array", "items": {"type": "string"}}
+  }
+}

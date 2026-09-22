@@ -1,0 +1,6 @@
+{"id": "evt_1001", "type": "payment.captured", "created_at": "2024-05-01T10:00:00Z", "amount": 42.5, "tags": ["webhook", "stripe"]}
+{"id": "evt_1002", "type": "payment.failed", "created_at": "2024-05-01T10:04:11Z", "amount": 0, "tags": []}
+{"id": "evt_1003", "type": "invoice.paid", "created_at": "2024-05-01T11:12:00Z", "amount": 1200, "tags": ["billing"]}
+{"id": "evt_1004", "type": "payment.captured", "created_at": "2024-05-01T12:30:45Z", "amount": 7.25, "tags": ["webhook"]}
+{"id": "evt_1005", "type": "payment.refunded", "created_at": "2024-05-01T13:00:00Z", "amount": 10, "tags": []}
+{"type": "payment.captured", "created_at": "2024-05-01T13:05:00Z", "amount": 3}
